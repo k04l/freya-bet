@@ -10,4 +10,4 @@ Charity DNA breed-bet landing page for Freya.
 - Venmo / PayPal pledge buttons are already on the page
 
 ## Scoring
-Sum of `min(guessed%, DNA%)` for matching breeds. Highest wins. Pot → Charity TBD.
+Sum of `min(guessed%, DNA%)` for matching breeds. Highest wins. All proceeds will be donated to [Rocket Dog Rescue](https://www.rocketdogrescue.org/).
